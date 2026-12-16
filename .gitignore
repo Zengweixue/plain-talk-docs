@@ -1,0 +1,13 @@
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
+
+# 运行时残留
+.claude/settings.local.json
+node_modules/
